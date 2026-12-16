@@ -1,3 +1,5 @@
+> **Use the newer, complete [mobile-only onboarding guide](00-START-HERE-MOBILE.md) first.** It contains all five scheduling prompts and exact smartphone setup actions; no Apps Script or extra service.
+
 # Start here — set this up entirely on your phone
 
 **For Oladotun Ajayi. Estimated first setup: one guided session. No PC, coding, terminal, GitHub app, API key, n8n, or paid automation subscription is needed to try the ChatGPT Plus approach.**
