@@ -2,7 +2,7 @@
 
 **A practical, phone-only AI opportunity assistant for Oladotun Ajayi.** It finds and assesses verified fellowships, jobs and funding opportunities for OppverseAI; tracks them in Google Sheets; prepares Gmail applications; and helps follow up.
 
-> **Start on your phone:** [01 — Step-by-step setup guide](01-SETUP-GUIDE.md). You don't need a laptop, programming knowledge, GitHub installation, API keys, n8n or additional paid software to test the ChatGPT Plus version.
+> **Start on your phone:** [OPEN THE COMPLETE MOBILE SETUP](00-START-HERE-MOBILE.md). It starts from the user's already connected Gmail/Drive and existing résumé, uses ChatGPT Plus Scheduled tasks, and needs no code or separate automation platform.
 
 ## Your Google Sheets database
 
@@ -14,8 +14,9 @@ The [initialisation prompt](prompts/01-INITIALIZE.md) first asks ChatGPT to make
 
 ## Follow in this order
 
-1. [01 — Phone-only setup guide](01-SETUP-GUIDE.md) — follow the exact steps.
-2. [02 — Profile checklist](02-PROFILE-TEMPLATE.md) — fill only missing eligibility details privately.
+1. [00 — Complete phone-only setup and five scheduling steps](00-START-HERE-MOBILE.md) — start here.
+2. [01 — Phone-only setup guide](01-SETUP-GUIDE.md) — follow the exact steps.
+3. [02 — Profile checklist](02-PROFILE-TEMPLATE.md) — fill only missing eligibility details privately.
 3. [03 — Google Sheets guide](03-GOOGLE-SHEETS.md) — preserve formatting and avoid duplicate rows.
 4. [Prompt 01 — Initialize the assistant](prompts/01-INITIALIZE.md) — make your Sheet copy, find your CV and verify app access.
 5. [Prompt 02 — Discover real opportunities](prompts/02-DAILY-RESEARCH.md) — research and update verified entries.
@@ -49,5 +50,7 @@ The [initialisation prompt](prompts/01-INITIALIZE.md) first asks ChatGPT to make
 GitHub hosts **instructions and copyable prompts**. It does not itself run daily searches, edit Sheets, or send emails. Scheduled ChatGPT tasks might not have access to the same connector actions as interactive sessions. Sending email and CV attachments can require approval and may be unsupported in unattended tasks. These capabilities must be tested on Oladotun's account, and the guide includes a fully mobile manual fallback.
 
 **Safety:** Never upload private résumés, Gmail messages, passwords, tokens, identifying documents, or private pitch details to this repository. Apply only to verified, relevant opportunities. Don't claim an application was sent/submitted without evidence. Do not automatically send unapproved applications.
+
+**The only required actions by Oladotun are inside his own ChatGPT and Google accounts; nobody else can schedule or authorize those tasks for him.**
 
 **For the repository owner:** This repository is private. Invite Oladotun as a GitHub collaborator if he will read the guide here, or provide him with the instructions through another accessible channel.
