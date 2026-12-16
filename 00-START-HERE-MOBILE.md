@@ -44,7 +44,7 @@ Open **Scheduled** in ChatGPT (on supported mobile apps or chatgpt.com in your m
 | **10:00 AM WAT** | Application preparation | [Copy 10 AM prompt](prompts/08-APPLICATION-TASK.md) |
 | **6:00 PM WAT** | Gmail monitoring | [Copy 6 PM prompt](prompts/09-MONITORING-TASK.md) |
 
-For each: open the prompt link, copy the content, paste it into ChatGPT and tell it: **"Schedule these instructions to run every day at [TIME] Africa/Lagos using my connected Google apps and my own copied Sheet URL. Confirm the task was created and show me the schedule."** Check each task appears in Scheduled, with the correct time, and enable phone notifications.
+For each: open the prompt link, copy the content, **replace MY_GOOGLE_SHEET_URL with your actual new copied Sheet link and MY_RESUME_DRIVE_URL with your actual private CV link**, paste the full edited prompt into ChatGPT and tell it: **"Schedule these instructions to run every day at [TIME] Africa/Lagos using my connected Google apps and my own copied Sheet URL. Confirm the task was created and show me the schedule."** Check each task appears in Scheduled, with the correct time, and enable phone notifications.
 
 **Do not assume task creation means connected-app access works in scheduled mode.** After its first run, open your Sheet and Gmail to confirm what actually changed. If the app action needs approval, review the approval notification. If it doesn't run, use the manual option in the next section and report the limitation.
 
