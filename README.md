@@ -21,9 +21,21 @@ The [initialisation prompt](prompts/01-INITIALIZE.md) first asks ChatGPT to make
 5. [Prompt 02 — Discover real opportunities](prompts/02-DAILY-RESEARCH.md) — research and update verified entries.
 6. [Prompt 03 — Prepare applications](prompts/03-APPLICATIONS.md) — verify application route, draft and get approval.
 7. [Test checklist](tests/CHECKLIST.md) — test with three real opportunities and one approved email to yourself.
-8. [04 — Automation guide](04-AUTOMATION-GUIDE.md) — attempt three scheduled tasks only after testing.
+8. [04 — Automation guide](04-AUTOMATION-GUIDE.md) — configure the original five scheduled tasks only after testing.
 9. [Prompt 04 — Monitor and follow up](prompts/04-FOLLOW-UP.md) — track replies and draft next steps.
 10. [Email application rules](05-EMAIL-APPLICATIONS.md), [email template](templates/application-email.md), [troubleshooting](06-TROUBLESHOOTING.md).
+
+## Five daily AI agents (WAT)
+
+| Time | Agent | Direct prompt |
+|---|---|---|
+| 6:00 AM | Global opportunities | [6 AM prompt](prompts/05-GLOBAL-DEVELOPMENT-TASK.md) |
+| 7:00 AM | Job discovery | [7 AM prompt](prompts/06-JOBS-TASK.md) |
+| 8:00 AM | Startup fundraising | [8 AM prompt](prompts/07-STARTUP-FUNDING-TASK.md) |
+| 10:00 AM | Application preparation | [10 AM prompt](prompts/08-APPLICATION-TASK.md) |
+| 6:00 PM | Application monitoring | [6 PM prompt](prompts/09-MONITORING-TASK.md) |
+
+[Complete five-task setup and limitations](04-AUTOMATION-GUIDE.md). All five are *instructions*, not yet active automations. The original five functional Sheet tabs are present, plus one additional Setup Guide. The 17 required fields in the initial plan are present; additional tracking fields are included.
 
 ## What is already available
 
