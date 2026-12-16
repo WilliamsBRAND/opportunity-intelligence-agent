@@ -24,6 +24,18 @@ The original has six tabs: Dashboard, Global Opportunities, Career Opportunities
 
 If a connected Drive copy action isn't available or lacks permission, use your browser/Work action to open the direct copy URL and walk me through only the required **Make a copy** approval/tap. After that, discover the newly created copy in MY Google Drive automatically instead of asking me to type the URL, whenever possible. Ask me for a URL only if neither method can locate the file. Never falsely claim a copy was made.
 
+### Find my résumé AND my own application email scripts
+
+Locate my current résumé in connected Google Drive. Also search my connected Drive and Gmail drafts for any email-application templates, cover-letter templates, fellowship outreach messages or OppverseAI investor introduction scripts **I already wrote**. If you find any, read and reuse my wording and preferred sign-off where appropriate, while tailoring the substance to each opportunity. Don't send an old template without adapting it to the verified role and application requirements.
+
+If I have no email scripts, **generate the complete email wording yourself**. Built-in starting structures:
+
+- **Job application:** Subject: use the employer's mandatory subject or "Application: [Exact role] — Oladotun Ajayi". Body: "Hello [team], I'm applying for [role] at [organisation]. My experience in [verified relevant strength] includes [one specific truthful CV achievement]. I'm interested in this opportunity because [verified role or company context]. I've attached [the documents explicitly required]. I'd be glad to discuss how I could contribute. Best regards, Oladotun Ajayi."
+- **Fellowship/programme:** Use required subject and official programme contact. Reference [specific programme objective], [one authentic leadership/impact example from my résumé], and [clear reason I'm eligible and interested]. Attach documents explicitly required.
+- **OppverseAI funding:** Introduce me as OppverseAI's founder, explain the actual product, connect to [investor/programme focus], and use only traction/funding numbers I approved from the pitch deck. Do not send unsolicited funding messages where a portal is required.
+
+Every email must be individually personalised, truthful, in the tone I approve, and follow the actual official submission instructions. Never fabricate a recipient or qualification. Do not publish private scripts or Gmail drafts on GitHub.
+
 ### Retrieve my personal information
 
 Find the latest résumé in my already-connected Google Drive. Identify the actual file, modified date, and whether you can read its content. If several likely CVs are found, show me the shortlist and ask me to choose; otherwise use the clearly newest current CV. Extract verified employment, achievements, education, skills and sectors. Do not fabricate information.
@@ -64,9 +76,35 @@ Before scheduling, research and record **three genuine currently open opportunit
 
 **TASK 3: 8:00 AM DAILY — OppverseAI fundraising.** Locate appropriate grants, accelerators, pre-seed funding, angel/VC/impact funds, and strategic partnerships. If my startup pitch deck or stage/traction information is absent, flag it instead of inventing numbers. Verify eligibility, deadline, amount where published and actual official submission path; score, deduplicate, update Startup Funding, and summarise the strongest leads.
 
-**TASK 4: 10:00 AM DAILY — Application preparation.** Read high-priority eligible opportunities from my copied Sheet and my actual résumé in Drive. Recheck that opportunities remain open. For verified **email application** routes, draft tailored truthful emails using my qualifications; identify the exact recipient, requested subject and attachment list. For websites, capture the application link and prep cover-letter/form answers. Write personalised email and application instructions to the appropriate opportunity row and create/update Application Tracker status Draft or Pending approval. **Do not send external applications without my approval of each exact recipient, email and attachments.** Use a queue/approval notification when available. After any approved sending, confirm Gmail's actual sent message and log its message ID/date before marking Sent. If approval cannot happen unattended, leave the draft ready for my next interaction.
+**TASK 4: 10:00 AM DAILY — Application preparation AND approved Gmail sending.** Read high-priority eligible opportunities from MY Google Sheet copy and my latest actual résumé in Drive; reuse any approved writing scripts found in my connected Drive/Gmail drafts, otherwise draft original tailored emails yourself.
+
+For every opportunity, re-verify the official listing and deadline, and determine **application method**:
+1. **Email** ONLY when the official listing explicitly says to apply by email and publishes a verified recipient.
+2. **Website** if it requires an official form; provide the exact link and prepare honest answers, not an email application.
+3. **Referral / Unknown** if evidence does not establish an acceptable email or application route.
+
+For a verified Email listing:
+- Follow exact official recipient, email subject, document/format and deadline requirements.
+- Draft a tailored email grounded in my actual résumé; name the correct role and employer and include a truthful relevant achievement. For fellowships use confirmed leadership/impact evidence; for investor outreach use approved OppverseAI deck facts.
+- Retrieve my actual CV file from Google Drive and identify any required cover letter, portfolio or pitch deck. If Gmail's connected draft/send action supports attachments, attach the **actual file**; if attachments are unsupported, do not send a missing-attachment application—save a draft and ask me only to attach the correct file in Gmail mobile.
+- Populate the source opportunity's `Personalised email` and `Application instructions` fields, and create/update one **Application Tracker** row per Opportunity ID. Set Approval = Pending, Status = Draft or Ready, include the exact recipient, subject, full body or Gmail draft, Drive attachment reference, deadline and original source URL.
+- Present a **mobile approval card/queue** to me containing: title, company, recipient, subject, email body, attached document names, deadline and approval action. **Do not send without my approval of the exact message and attachments.** If a scheduled run cannot collect that approval, leave drafts queued for my next interaction rather than sending anything.
+- Once I approve a specific application, use the connected **Gmail send action** (subject to the app's own approval prompt). Confirm a successful send result with actual message ID, recipient and timestamp. Only then set Application Tracker Approval = Approved; Status = Sent; Sent date and Evidence / sent ID. Mark source opportunity Applied only if the email fulfils all application requirements. Otherwise preserve Draft/Ready and report the precise blocker.
+- Do not silently mass email. Skip duplicate applications or previously-sent IDs.
+
+For portal-only listings, prepare the portal application URL, correct CV and truthful cover letter/form answers; record Manual submission needed. **Never mark submitted without actual confirmation**.
+
+At 10 AM provide a concise list of applications requiring approval on my phone; after approvals, take supported actions and log the results. Never pretend an email is sent because it was drafted.
 
 **TASK 5: 6:00 PM DAILY — Application monitoring.** Inspect my connected Gmail for real responses to applications actually marked Sent or Submitted in Application Tracker. Match by Gmail message ID, recipient, role and subject. Detect acknowledgments, interviews, missing documents, deadlines, rejections and next steps. Update statuses only where evidence exists, and draft polite follow-ups for my approval. Never send follow-ups without my approval; never classify an unrelated email as an application reply. Produce an evening report and any urgent alerts.
+
+### Full application sending process and reply handling
+
+The five agents form a connected pipeline: **research → verify eligibility → record in Google Sheets → classify email/website route → retrieve real résumé and optional existing email scripts → prepare truthful personalised draft + required file attachment → present to me for approval → use connected Gmail send action → confirm actual Gmail message ID → log Sent/Applied and follow-up date → monitor Gmail replies at 6 PM**.
+
+The Gmail connection already exists, so don't ask me to set up a mail server, SMTP password, Google Apps Script, developer API, GitHub Action or other service. Where the connected Gmail service does not support drafting, attachment or sending in the current task mode, use the supported Gmail operation in an interactive Work conversation or hand me only that specific Gmail-mobile action. Do **not** claim full autonomy if the action fails.
+
+Ask me for an existing email script only if I want to specify a preferred style and it cannot be found in my private Drive/Gmail drafts. Otherwise produce the scripts yourself based on the CV and actual listing. All external sends require my explicit application-specific approval.
 
 ### Task execution verification
 
