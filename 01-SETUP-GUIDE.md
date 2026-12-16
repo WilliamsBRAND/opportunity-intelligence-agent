@@ -29,7 +29,7 @@ Paste [daily discovery prompt](prompts/02-DAILY-RESEARCH.md). Ask for **three** 
 Then paste [application prompt](prompts/03-APPLICATIONS.md). Ask for **one** email draft, review it and its CV attachment. Send a test only to your own email address with your approval. Never claim an email was sent until Gmail returns a sent confirmation or message ID.
 
 ## Step 6 — Turn on a schedule only after the test
-Read [scheduling guide](04-AUTOMATION-GUIDE.md). Scheduled research is useful, but a scheduled task may be unable to use an app action that worked interactively. Configure and test the trigger in *his account*, not someone else's. If scheduled Google Sheets writes or Gmail actions fail, use the manual phone workflow or an optional cloud automation later.
+Read [scheduling guide](04-AUTOMATION-GUIDE.md) for the original **five** distinct tasks (6 AM global opportunities, 7 AM jobs, 8 AM startup funding, 10 AM applications, 6 PM monitoring). Scheduled research is useful, but a scheduled task may be unable to use an app action that worked interactively. Configure and test the trigger in *his account*, not someone else's. If scheduled Google Sheets writes or Gmail actions fail, use the manual phone workflow or an optional cloud automation later.
 
 ## Step 7 — Everyday use
 Open Google Sheets on your phone to see new matches. Review draft applications in Gmail, check original source pages, and approve or reject each application. Follow up from the tracker. Keep the sheet as the record of truth.
