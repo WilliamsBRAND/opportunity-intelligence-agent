@@ -32,7 +32,9 @@ Paste [Daily test research prompt](prompts/02-DAILY-RESEARCH.md), ask for one re
 
 Paste [Application prompt](prompts/03-APPLICATIONS.md). Ask ChatGPT to draft one application using your correct résumé. Review the official application instructions, recipient and required attachments. **Do not authorise any real application email yet**. Test a draft in Gmail or, with your approval, an email sent **to yourself** with the correct attachment. Check your Gmail Sent folder before treating it as sent.
 
-## Step 6 — Create all five daily schedules (WAT)
+## Step 6 — Ask ChatGPT to create all five daily schedules for you (WAT)
+
+**Easiest option:** Open [the one-shot activation prompt](prompts/10-ACTIVATE-ALL-FIVE.md), copy it and paste it into your ChatGPT conversation **after finishing the test**. Ask ChatGPT to execute it. The prompt instructs ChatGPT to create all five tasks directly, using the real URLs from your personal setup, and to verify their status. You should not need to create the tasks individually if the account exposes task creation. If it can't, it must say so. You may instead follow the manual per-task steps below.
 
 Open **Scheduled** in ChatGPT (on supported mobile apps or chatgpt.com in your mobile browser), or ask ChatGPT directly to schedule a task in your conversation. Use **one prompt per task**. The table links below open copyable prompts:
 
